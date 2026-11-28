@@ -1,4 +1,6 @@
+import {cache} from 'react';
 import {listAdminPosts, type ContentPost} from '@/lib/backendStore';
+import type {EditorialSearchParams} from '@/lib/editorialPagination';
 import {editorialSections, isListBlock, listItems} from '@/lib/editorialContent';
 import {newsArticles as legacyNewsArticles, type NewsArticle} from '@/lib/news';
 import {siteUrl} from '@/lib/site';
@@ -72,7 +74,7 @@ function postToArticle(post: ContentPost): NewsArticle {
   };
 }
 
-export async function getAllNewsArticles() {
+const readNewsCatalog = cache(async () => {
   const adminPosts = await listAdminPosts('news');
   const published = adminPosts
     .filter((post) => post.status === 'published')
@@ -83,7 +85,8 @@ export async function getAllNewsArticles() {
   // Keep them addressable so historic, externally discovered URLs remain useful
   // editorial pages instead of becoming 404s. CMS content takes precedence when
   // it has the same canonical topic fingerprint.
-  const articles = [...published, ...legacyNewsArticles]
+  const candidates = [...published, ...legacyNewsArticles];
+  const articles = candidates
     .filter((article) => {
       if (seen.has(article.slug)) return false;
       const topic = newsContentFingerprint(article);
@@ -93,22 +96,39 @@ export async function getAllNewsArticles() {
       return true;
     })
     .sort((a, b) => b.date.localeCompare(a.date) || b.updatedAt.localeCompare(a.updatedAt));
-  return articles;
+  return {articles, candidates};
+});
+
+export async function getAllNewsArticles() {
+  return (await readNewsCatalog()).articles;
 }
 
 export async function getAllNewsSlugs() {
   return (await getAllNewsArticles()).map((article) => article.slug);
 }
 
-export async function getNewsArticleBySlug(slug: string) {
-  return (await getAllNewsArticles()).find((article) => article.slug === slug);
+export async function resolveNewsArticle(slug: string) {
+  const {articles, candidates} = await readNewsCatalog();
+  const exact = articles.find((article) => article.slug === slug);
+  if (exact) return exact;
+
+  const duplicate = candidates.find((article) => article.slug === slug);
+  if (!duplicate) return null;
+  const fingerprint = newsContentFingerprint(duplicate);
+  return articles.find((article) => newsContentFingerprint(article) === fingerprint) ?? null;
 }
 
-export async function getNewsCanonicalSlug(slug: string) {
-  const post = (await listAdminPosts('news')).find((item) => item.status === 'published' && item.slug === slug);
-  if (!post) return null;
-  const fingerprint = newsContentFingerprint(postToArticle(post));
-  return (await getAllNewsArticles()).find((article) => newsContentFingerprint(article) === fingerprint)?.slug || null;
+export function canonicalNewsPath(slug: string, searchParams: EditorialSearchParams) {
+  const query = new URLSearchParams();
+  for (const [name, value] of Object.entries(searchParams)) {
+    if (Array.isArray(value)) {
+      value.forEach((item) => query.append(name, item));
+    } else if (value !== undefined) {
+      query.append(name, value);
+    }
+  }
+  const path = '/en/news/' + encodeURIComponent(slug);
+  return query.size ? path + '?' + query.toString() : path;
 }
 
 export async function getNewsCategories() {

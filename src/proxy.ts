@@ -1,6 +1,6 @@
 import createMiddleware from 'next-intl/middleware';
 import {NextResponse, type NextRequest} from 'next/server';
-import {locales, pathnames, routing} from './i18n/routing';
+import {isLocale, locales, pathnames, routing} from './i18n/routing';
 import {ADMIN_COOKIE_NAME, verifyAdminSession} from './lib/adminAuth';
 
 const intlMiddleware = createMiddleware(routing);
@@ -42,18 +42,21 @@ export default function proxy(request: NextRequest) {
   // content. Redirect before next-intl's temporary locale redirect so Google
   // receives a permanent canonical signal.
   const pathParts = pathname.split('/');
-  if ((request.method === 'GET' || request.method === 'HEAD') && pathname === '/') {
+  const isPublicRead = request.method === 'GET' || request.method === 'HEAD';
+  const isUnprefixedNewsArticle = pathParts.length === 3 && pathParts[1] === 'news' && Boolean(pathParts[2]);
+  const isLocalizedNewsArticle = pathParts.length === 4 && pathParts[2] === 'news' && Boolean(pathParts[3]);
+  if (isPublicRead && pathname === '/') {
     const url = request.nextUrl.clone();
     url.pathname = '/en';
     return NextResponse.redirect(url, 308);
   }
-  if ((request.method === 'GET' || request.method === 'HEAD') && publicPathnames.has(pathname)) {
+  if (isPublicRead && publicPathnames.has(pathname)) {
     const url = request.nextUrl.clone();
     url.pathname = `/en${pathname}`;
     return NextResponse.redirect(url, 308);
   }
   if (
-    (request.method === 'GET' || request.method === 'HEAD') &&
+    isPublicRead &&
     pathParts.length === 3 &&
     locales.some((locale) => locale !== 'en' && locale === pathParts[1]) &&
     englishOnlySupportPaths.has(pathParts[2])
@@ -63,7 +66,8 @@ export default function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
   if (
-    (request.method === 'GET' || request.method === 'HEAD') &&
+    isPublicRead &&
+    !isUnprefixedNewsArticle &&
     (pathname === '/news' || pathname.startsWith('/news/') || pathname === '/blog' || pathname.startsWith('/blog/'))
   ) {
     const url = request.nextUrl.clone();
@@ -74,7 +78,8 @@ export default function proxy(request: NextRequest) {
   // News and Blog are currently authored in English only. Redirecting non-English
   // route variants avoids exposing duplicate, noindex pages through language links.
   const isNonEnglishEditorialRoute =
-    (request.method === 'GET' || request.method === 'HEAD') &&
+    isPublicRead &&
+    !isLocalizedNewsArticle &&
     englishEditorialLocales.has(pathParts[1]) &&
     (pathParts[2] === 'news' || pathParts[2] === 'blog');
   if (isNonEnglishEditorialRoute) {
@@ -94,6 +99,9 @@ export default function proxy(request: NextRequest) {
       }
     });
   }
+  // Top-level aliases already handled above can resolve in their real routes.
+  // For unknown paths, let Next.js return 404 at the requested URL.
+  if (isPublicRead && !isLocale(pathParts[1])) return NextResponse.next();
   return intlMiddleware(request);
 }
 

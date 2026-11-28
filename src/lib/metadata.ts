@@ -1,5 +1,6 @@
 import type {Metadata} from 'next';
 import type {Locale} from '@/i18n/routing';
+import {editorialPagination, type EditorialSearchParams} from './editorialPagination';
 import {alternatesFor, canonicalFor, siteUrl} from './site';
 
 const defaultOgImage = {
@@ -85,4 +86,22 @@ export function englishOnlyEditorialMetadata(
     },
     ...(locale !== 'en' ? {robots: {index: false, follow: true}} : {})
   };
+}
+
+export function editorialListMetadata(
+  locale: Locale,
+  path: '/news' | '/blog',
+  title: string,
+  description: string,
+  articleCount: number,
+  searchParams?: EditorialSearchParams
+): Metadata {
+  const {canonicalPage} = editorialPagination(articleCount, searchParams);
+  const listPath = canonicalPage ? path + '?page=' + canonicalPage : path;
+  const listTitle = canonicalPage ? title + ' – Page ' + canonicalPage : title;
+  const metadata = englishOnlyEditorialMetadata(locale, listPath, listTitle, description);
+  if (!canonicalPage && (searchParams?.page !== undefined || searchParams?.perPage !== undefined)) {
+    metadata.robots = {index: false, follow: true};
+  }
+  return metadata;
 }

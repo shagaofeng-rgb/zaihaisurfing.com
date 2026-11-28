@@ -5,7 +5,8 @@ import type {Locale} from '@/i18n/routing';
 import {Link} from '@/i18n/navigation';
 import {ArticleContents, EditorialContent} from '@/components/EditorialContent';
 import {englishOnlyEditorialMetadata} from '@/lib/metadata';
-import {getAllNewsSlugs, getNewsArticleBySlug, getNewsCanonicalSlug} from '@/lib/newsFeed';
+import type {EditorialSearchParams} from '@/lib/editorialPagination';
+import {canonicalNewsPath, getAllNewsSlugs, resolveNewsArticle} from '@/lib/newsFeed';
 import {siteUrl} from '@/lib/site';
 
 export const dynamic = 'force-dynamic';
@@ -14,20 +15,25 @@ export async function generateStaticParams() {
   return (await getAllNewsSlugs()).map((slug) => ({slug}));
 }
 
-export async function generateMetadata({
-  params
-}: {
+type NewsArticlePageProps = {
   params: Promise<{locale: Locale; slug: string}>;
-}): Promise<Metadata> {
+  searchParams: Promise<EditorialSearchParams>;
+};
+
+async function getArticleForPage({params, searchParams}: NewsArticlePageProps) {
   const {locale, slug} = await params;
-  const article = await getNewsArticleBySlug(slug);
-  if (!article) {
-    const canonicalSlug = await getNewsCanonicalSlug(slug);
-    if (canonicalSlug) permanentRedirect(`/en/news/${canonicalSlug}`);
-    notFound();
+  const article = await resolveNewsArticle(slug);
+  if (!article) notFound();
+  if (locale !== 'en' || article.slug !== slug) {
+    permanentRedirect(canonicalNewsPath(article.slug, await searchParams));
   }
+  return article;
+}
+
+export async function generateMetadata(props: NewsArticlePageProps): Promise<Metadata> {
+  const article = await getArticleForPage(props);
   const imageUrl = article.hero.startsWith('http') ? article.hero : `${siteUrl}${article.hero}`;
-  return englishOnlyEditorialMetadata(locale, `/news/${slug}`, `${article.title} | ZAIHAI News`, article.excerpt, {
+  return englishOnlyEditorialMetadata('en', `/news/${article.slug}`, `${article.title} | ZAIHAI News`, article.excerpt, {
     url: imageUrl,
     width: 1200,
     height: 630,
@@ -35,19 +41,9 @@ export async function generateMetadata({
   });
 }
 
-export default async function NewsArticlePage({
-  params
-}: {
-  params: Promise<{locale: Locale; slug: string}>;
-}) {
-  const {locale, slug} = await params;
-  const article = await getNewsArticleBySlug(slug);
-  if (!article) {
-    const canonicalSlug = await getNewsCanonicalSlug(slug);
-    if (canonicalSlug) permanentRedirect(`/en/news/${canonicalSlug}`);
-    notFound();
-  }
-  setRequestLocale(locale);
+export default async function NewsArticlePage(props: NewsArticlePageProps) {
+  const article = await getArticleForPage(props);
+  setRequestLocale('en');
 
   const imageUrl = article.hero.startsWith('http') ? article.hero : `${siteUrl}${article.hero}`;
   const primarySource = article.sources[0];

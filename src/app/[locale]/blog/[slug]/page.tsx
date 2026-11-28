@@ -5,7 +5,9 @@ import type {Locale} from '@/i18n/routing';
 import {Link} from '@/i18n/navigation';
 import {ArticleContents, EditorialContent} from '@/components/EditorialContent';
 import {englishOnlyEditorialMetadata} from '@/lib/metadata';
-import {getAllBlogSlugs, getBlogArticleBySlug, getBlogCanonicalSlug} from '@/lib/blogFeed';
+import {getAllBlogSlugs, getArchivedNewsCanonicalSlug, getBlogArticleBySlug, getBlogCanonicalSlug} from '@/lib/blogFeed';
+import type {EditorialSearchParams} from '@/lib/editorialPagination';
+import {canonicalNewsPath} from '@/lib/newsFeed';
 import {siteUrl} from '@/lib/site';
 
 export const dynamic = 'force-dynamic';
@@ -14,20 +16,29 @@ export async function generateStaticParams() {
   return (await getAllBlogSlugs()).map((slug) => ({slug}));
 }
 
-export async function generateMetadata({
-  params
-}: {
+type BlogArticlePageProps = {
   params: Promise<{locale: Locale; slug: string}>;
-}): Promise<Metadata> {
-  const {locale, slug} = await params;
+  searchParams: Promise<EditorialSearchParams>;
+};
+
+async function getArticleForPage({params, searchParams}: BlogArticlePageProps) {
+  const {slug} = await params;
   const article = await getBlogArticleBySlug(slug);
-  if (!article) {
-    const canonicalSlug = await getBlogCanonicalSlug(slug);
-    if (canonicalSlug) permanentRedirect(`/en/blog/${canonicalSlug}`);
-    notFound();
-  }
+  if (article) return article;
+
+  const newsSlug = await getArchivedNewsCanonicalSlug(slug);
+  if (newsSlug) permanentRedirect(canonicalNewsPath(newsSlug, await searchParams));
+
+  const canonicalSlug = await getBlogCanonicalSlug(slug);
+  if (canonicalSlug) permanentRedirect('/en/blog/' + canonicalSlug);
+  notFound();
+}
+
+export async function generateMetadata(props: BlogArticlePageProps): Promise<Metadata> {
+  const {locale} = await props.params;
+  const article = await getArticleForPage(props);
   const imageUrl = article.hero.startsWith('http') ? article.hero : `${siteUrl}${article.hero}`;
-  return englishOnlyEditorialMetadata(locale, `/blog/${slug}`, `${article.title} | ZAIHAI Guide`, article.excerpt, {
+  return englishOnlyEditorialMetadata(locale, `/blog/${article.slug}`, `${article.title} | ZAIHAI Guide`, article.excerpt, {
     url: imageUrl,
     width: 1200,
     height: 630,
@@ -35,18 +46,9 @@ export async function generateMetadata({
   });
 }
 
-export default async function BlogArticlePage({
-  params
-}: {
-  params: Promise<{locale: Locale; slug: string}>;
-}) {
-  const {locale, slug} = await params;
-  const article = await getBlogArticleBySlug(slug);
-  if (!article) {
-    const canonicalSlug = await getBlogCanonicalSlug(slug);
-    if (canonicalSlug) permanentRedirect(`/en/blog/${canonicalSlug}`);
-    notFound();
-  }
+export default async function BlogArticlePage(props: BlogArticlePageProps) {
+  const {locale} = await props.params;
+  const article = await getArticleForPage(props);
   setRequestLocale(locale);
 
   const imageUrl = article.hero.startsWith('http') ? article.hero : `${siteUrl}${article.hero}`;

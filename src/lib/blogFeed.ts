@@ -1,6 +1,8 @@
+import {cache} from 'react';
 import {listAdminPosts, type ContentPost} from '@/lib/backendStore';
 import {editorialSections, isListBlock, listItems} from '@/lib/editorialContent';
-import type {NewsArticle} from '@/lib/news';
+import {newsArticles as archivedNews, type NewsArticle} from '@/lib/news';
+import {resolveNewsArticle} from '@/lib/newsFeed';
 import {siteUrl} from '@/lib/site';
 
 export function blogContentFingerprint(article: Pick<NewsArticle, 'title' | 'excerpt'>) {
@@ -78,9 +80,27 @@ function postToBlogArticle(post: ContentPost): NewsArticle {
   };
 }
 
-export async function getAllBlogArticles() {
-  const adminPosts = await listAdminPosts('blog');
-  const published = adminPosts.filter((post) => post.status === 'published').map(postToBlogArticle);
+const readPublishedBlogPosts = cache(async () =>
+  (await listAdminPosts('blog')).filter((post) => post.status === 'published')
+);
+
+function isArchivedNewsCopy(post: ContentPost) {
+  const original = archivedNews.find((article) => article.slug === post.slug);
+  if (!original || post.title !== original.title || post.excerpt !== original.excerpt) return false;
+
+  const sections = editorialSections(post.content, 'Buyer context');
+  return sections.length === original.body.length && sections.every((section, index) => {
+    const expected = original.body[index];
+    return section.heading === expected.heading
+      && section.paragraphs.length === expected.paragraphs.length
+      && section.paragraphs.every((paragraph, position) => paragraph === expected.paragraphs[position]);
+  });
+}
+
+export const getAllBlogArticles = cache(async () => {
+  const published = (await readPublishedBlogPosts())
+    .filter((post) => !isArchivedNewsCopy(post))
+    .map(postToBlogArticle);
   const seen = new Set<string>();
   const seenTopics = new Set<string>();
   return published
@@ -93,6 +113,12 @@ export async function getAllBlogArticles() {
       return true;
     })
     .sort((a, b) => b.date.localeCompare(a.date) || b.updatedAt.localeCompare(a.updatedAt));
+});
+
+export async function getArchivedNewsCanonicalSlug(slug: string) {
+  const post = (await readPublishedBlogPosts()).find((article) => article.slug === slug);
+  if (!post || !isArchivedNewsCopy(post)) return null;
+  return (await resolveNewsArticle(slug))?.slug ?? null;
 }
 
 export async function getAllBlogSlugs() {
@@ -104,7 +130,7 @@ export async function getBlogArticleBySlug(slug: string) {
 }
 
 export async function getBlogCanonicalSlug(slug: string) {
-  const post = (await listAdminPosts('blog')).find((item) => item.status === 'published' && item.slug === slug);
+  const post = (await readPublishedBlogPosts()).find((item) => item.slug === slug);
   if (!post) return null;
   const fingerprint = blogContentFingerprint(postToBlogArticle(post));
   return (await getAllBlogArticles()).find((article) => blogContentFingerprint(article) === fingerprint)?.slug || null;

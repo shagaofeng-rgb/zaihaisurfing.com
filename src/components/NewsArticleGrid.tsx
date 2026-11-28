@@ -1,32 +1,18 @@
 import {Link} from '@/i18n/navigation';
 import type {NewsArticle} from '@/lib/news';
-
-const PAGE_SIZE_OPTIONS = [15, 30, 45] as const;
-
-type SearchParams = Record<string, string | string[] | undefined>;
+import {editorialPagination, EDITORIAL_PAGE_SIZES, type EditorialSearchParams} from '@/lib/editorialPagination';
 
 type NewsArticleGridProps = {
   articles: NewsArticle[];
   basePath: string;
   articleBasePath?: string;
-  searchParams?: SearchParams;
+  searchParams?: EditorialSearchParams;
 };
-
-function numericParam(value: string | string[] | undefined, fallback: number) {
-  const raw = Array.isArray(value) ? value[0] : value;
-  const parsed = Number(raw);
-  return Number.isFinite(parsed) && parsed > 0 ? Math.floor(parsed) : fallback;
-}
-
-function pageSizeFrom(searchParams?: SearchParams) {
-  const requested = numericParam(searchParams?.perPage, 15);
-  return PAGE_SIZE_OPTIONS.includes(requested as (typeof PAGE_SIZE_OPTIONS)[number]) ? requested : 15;
-}
 
 function hrefFor(basePath: string, page: number, perPage: number) {
   const params = new URLSearchParams();
   if (page > 1) params.set('page', String(page));
-  if (perPage !== 15) params.set('perPage', String(perPage));
+  if (perPage !== EDITORIAL_PAGE_SIZES[0]) params.set('perPage', String(perPage));
   const query = params.toString();
   return query ? `${basePath}?${query}` : basePath;
 }
@@ -36,10 +22,7 @@ function articleHref(basePath: string, slug: string) {
 }
 
 export function NewsArticleGrid({articles, basePath, articleBasePath = basePath, searchParams}: NewsArticleGridProps) {
-  const perPage = pageSizeFrom(searchParams);
-  const totalPages = Math.max(1, Math.ceil(articles.length / perPage));
-  const requestedPage = numericParam(searchParams?.page, 1);
-  const page = Math.min(Math.max(requestedPage, 1), totalPages);
+  const {page, perPage, totalPages} = editorialPagination(articles.length, searchParams);
   const start = (page - 1) * perPage;
   const visibleArticles = articles.slice(start, start + perPage);
 
@@ -50,7 +33,7 @@ export function NewsArticleGrid({articles, basePath, articleBasePath = basePath,
         <form action={basePath}>
           <label htmlFor="news-per-page">Per page</label>
           <select id="news-per-page" name="perPage" defaultValue={String(perPage)}>
-            {PAGE_SIZE_OPTIONS.map((option) => <option key={option} value={option}>{option}</option>)}
+            {EDITORIAL_PAGE_SIZES.map((option) => <option key={option} value={option}>{option}</option>)}
           </select>
           <button type="submit">Apply</button>
         </form>

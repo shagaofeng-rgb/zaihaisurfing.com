@@ -1,6 +1,18 @@
-import {permanentRedirect} from 'next/navigation';
+import {notFound, permanentRedirect} from 'next/navigation';
+import type {EditorialSearchParams} from '@/lib/editorialPagination';
+import {canonicalNewsPath, resolveNewsArticle} from '@/lib/newsFeed';
 
-export default async function NewsArticleRedirectPage({params}: {params: Promise<{slug: string}>}) {
+export const dynamic = 'force-dynamic';
+
+export default async function NewsArticleRedirectPage({
+  params,
+  searchParams
+}: {
+  params: Promise<{slug: string}>;
+  searchParams: Promise<EditorialSearchParams>;
+}) {
   const {slug} = await params;
-  permanentRedirect(`/en/news/${slug}`);
+  const article = await resolveNewsArticle(slug);
+  if (!article) notFound();
+  permanentRedirect(canonicalNewsPath(article.slug, await searchParams));
 }

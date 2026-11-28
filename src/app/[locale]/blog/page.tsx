@@ -3,34 +3,32 @@ import {setRequestLocale} from 'next-intl/server';
 import type {Locale} from '@/i18n/routing';
 import {Link} from '@/i18n/navigation';
 import {NewsArticleGrid} from '@/components/NewsArticleGrid';
-import {englishOnlyEditorialMetadata} from '@/lib/metadata';
+import {editorialListMetadata} from '@/lib/metadata';
+import type {EditorialSearchParams} from '@/lib/editorialPagination';
 import {getAllBlogArticles} from '@/lib/blogFeed';
 
 export const dynamic = 'force-dynamic';
-
-function hasListParams(searchParams?: Record<string, string | string[] | undefined>) {
-  return Boolean(searchParams?.page || searchParams?.perPage);
-}
 
 export async function generateMetadata({
   params,
   searchParams
 }: {
   params: Promise<{locale: Locale}>;
-  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+  searchParams?: Promise<EditorialSearchParams>;
 }): Promise<Metadata> {
   const {locale} = await params;
   const query = await searchParams;
-  const metadata = englishOnlyEditorialMetadata(
+  const count = query?.page !== undefined && query.perPage === undefined
+    ? (await getAllBlogArticles()).length - 1
+    : 0;
+  return editorialListMetadata(
     locale,
     '/blog',
     'Buying Guides & Product Knowledge | ZAIHAI SURFING',
-    'Commercial water sports buying guides for electric surfboards, fuel-powered surfboards, go-kart boats, resorts, rentals and distributors.'
+    'Commercial water sports buying guides for electric surfboards, fuel-powered surfboards, go-kart boats, resorts, rentals and distributors.',
+    count,
+    query
   );
-  if (hasListParams(query) || locale !== 'en') {
-    metadata.robots = {index: false, follow: true};
-  }
-  return metadata;
 }
 
 export default async function BlogPage({
@@ -38,7 +36,7 @@ export default async function BlogPage({
   searchParams
 }: {
   params: Promise<{locale: Locale}>;
-  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+  searchParams?: Promise<EditorialSearchParams>;
 }) {
   const {locale} = await params;
   const query = await searchParams;
