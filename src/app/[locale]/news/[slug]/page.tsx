@@ -131,6 +131,7 @@ export default async function NewsArticlePage(props: NewsArticlePageProps) {
             <p className="section-kicker">Editorial context</p>
             <h2>Industry relevance</h2>
             <p>{article.productFit}</p>
+            {article.slug === 'electric-surfboard-resort-demo-slots' && <Link href="/products/x1-pro">View the X1 Pro electric surfboard</Link>}
           </section> : null}
           <section id="sources">
             <p className="section-kicker">Verification</p>

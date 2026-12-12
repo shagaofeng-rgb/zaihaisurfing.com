@@ -4,6 +4,7 @@ import type {EditorialSearchParams} from '@/lib/editorialPagination';
 import {editorialSections, isListBlock, listItems} from '@/lib/editorialContent';
 import {newsArticles as legacyNewsArticles, type NewsArticle} from '@/lib/news';
 import {siteUrl} from '@/lib/site';
+import {industryEditions} from './industryEditions';
 
 function slugify(value: string) {
   return value.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -85,7 +86,7 @@ const readNewsCatalog = cache(async () => {
   // Keep them addressable so historic, externally discovered URLs remain useful
   // editorial pages instead of becoming 404s. CMS content takes precedence when
   // it has the same canonical topic fingerprint.
-  const candidates = [...published, ...legacyNewsArticles];
+  const candidates = [...published, ...industryEditions, ...legacyNewsArticles];
   const articles = candidates
     .filter((article) => {
       if (seen.has(article.slug)) return false;
