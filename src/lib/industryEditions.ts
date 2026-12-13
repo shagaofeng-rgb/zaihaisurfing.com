@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-guest-launch-map",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "title": "Beach patrol hours and the electric surfboard launch map",
+    "excerpt": "An electric surfboard booking page needs a confirmed meeting point, the permitted activity area and the time the operator can run the session.",
+    "hero": "/editorial/electric-surfboard-guest-launch-map.webp",
+    "heroAlt": "Electric surfboard and buoyancy vest beside a sheltered bay with marker buoys",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-guest-launch-map.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-guest-launch-map.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-13"
+    },
+    "tags": [
+      "Resorts",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Randwick City Council",
+        "title": "More lifeguards, longer hours: patrols return to Malabar and Little Bay - Randwick City Council",
+        "url": "https://www.randwick.nsw.gov.au/about-us/news/news-items/2026/december/more-lifeguards%2C-longer-hours-patrols-return-to-malabar-and-little-bay",
+        "publishedDate": "2026-12-01",
+        "accessedDate": "2026-12-13",
+        "note": "Public lifeguard hours at two Randwick beaches."
+      }
+    ],
+    "keyTakeaways": [
+      "Label public patrol hours separately from the operator’s appointment window.",
+      "Confirm permitted areas locally before accepting bookings."
+    ],
+    "body": [
+      {
+        "heading": "The beach service announcement",
+        "paragraphs": [
+          "Randwick City Council announced on 1 December that lifeguards would return to Malabar and Little Bay on 5 December, with longer daily patrols. This is a public beach service announcement. It grants no permission for powered boards and says nothing about commercial surfboard sessions."
+        ]
+      },
+      {
+        "heading": "Why can two timetables cause confusion?",
+        "paragraphs": [
+          "Picture a visitor who sees a beach timetable ending at 6 pm and a watersports desk closing at 4 pm. The visitor assumes a late booking is possible because staff are still on the beach. A single line saying “open daily” has left the guest to reconcile unrelated services.",
+          "At ZAIHAI SURFING we would publish the operator’s appointment window beside a named meeting point. A second line should explain who confirms the activity area and how a change in location will reach the guest. Keep public patrol information clearly attributed to the local authority."
+        ]
+      },
+      {
+        "heading": "What belongs on a resort’s equipment page?",
+        "paragraphs": [
+          "A resort considering the X1 Pro electric surfboard can give guests a picture of the board and a separate, locally approved map of the operating area. A promotional beach photograph cannot tell a visitor where a powered activity is authorised.",
+          "Before opening reservations, have the operator confirm local requirements with the relevant authority and review the booking language with its staff. This example concerns the guest information provided by a resort. It makes no claim that either Randwick beach permits an X1 Pro session."
+        ]
+      }
+    ],
+    "productFit": "For X1 Pro enquiries, tell us about your confirmed operating area and guest programme.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-resort-demo-slots",
     "date": "2026-12-12",
     "updatedAt": "2026-12-12",
