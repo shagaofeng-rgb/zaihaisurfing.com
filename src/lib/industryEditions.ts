@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "sup-or-electric-surfboard-rental-menu",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "title": "SUP or electric surfboard? A clearer rental menu for guests",
+    "excerpt": "Put propulsion and the included equipment next to each rental price so visitors can tell a paddleboard session from an electric surfboard enquiry.",
+    "hero": "/editorial/sup-or-electric-surfboard-rental-menu.webp",
+    "heroAlt": "A paddleboard and paddle by the wall and a powered board on a low stand overlooking the coast",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/sup-or-electric-surfboard-rental-menu.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/sup-or-electric-surfboard-rental-menu.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-14"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "International Surfing Association",
+        "title": "San Clemente, California to Host 2027 ISA World SUP and Paddleboard Championship",
+        "url": "https://isasurf.org/san-clemente-california-to-host-2027-isa-world-sup-and-paddleboard-championship/",
+        "publishedDate": "2026-12-10",
+        "accessedDate": "2026-12-14",
+        "note": "Dates and host city for the 2027 SUP and paddleboard championship."
+      }
+    ],
+    "keyTakeaways": [
+      "Name the propulsion method on the booking card.",
+      "Confirm access for the specific activity offered."
+    ],
+    "body": [
+      {
+        "heading": "Paddle sports in San Clemente",
+        "paragraphs": [
+          "The International Surfing Association announced that San Clemente, California, will host its World SUP and Paddleboard Championship from 5 to 11 April 2027. The announcement concerns paddle sports. Electric surfboards are a separate category in a resort catalogue."
+        ]
+      },
+      {
+        "heading": "What does a visitor mean by a board rental?",
+        "paragraphs": [
+          "A guest who asks for “a board like the ones in San Clemente” has given the desk a destination and very little else. Ask what the guest expects to hold. A paddle, a hand controller and an empty pair of hands point to three different conversations.",
+          "Try opening the booking page on a phone. Cover the pictures with a hand. Can a visitor still pick the right session from its name and price? If both rows say “premium board experience”, the photographs are doing too much of the work."
+        ]
+      },
+      {
+        "heading": "Price the session the guest can actually book",
+        "paragraphs": [
+          "For an X1 Pro electric surfboard enquiry, we would put the word “electric” in the first line and list what the operator supplies. Separate the time reserved for an introduction from the time allocated on the water. Confirm accessory availability before promising a package.",
+          "Keep a separate availability calendar for each activity. A paddleboard slot on a particular beach says nothing about permission for powered craft there. Verify the operating area with the local authority, then show the confirmed meeting point before checkout."
+        ]
+      }
+    ],
+    "productFit": "For X1 Pro enquiries, tell us about your confirmed operating area and guest programme.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-guest-launch-map",
     "date": "2026-12-13",
     "updatedAt": "2026-12-13",

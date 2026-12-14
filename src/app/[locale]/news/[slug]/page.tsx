@@ -131,7 +131,7 @@ export default async function NewsArticlePage(props: NewsArticlePageProps) {
             <p className="section-kicker">Editorial context</p>
             <h2>Industry relevance</h2>
             <p>{article.productFit}</p>
-            {['electric-surfboard-resort-demo-slots', 'electric-surfboard-guest-launch-map'].includes(article.slug) && <Link href="/products/x1-pro">View the X1 Pro electric surfboard</Link>}
+            {['sup-or-electric-surfboard-rental-menu', 'electric-surfboard-resort-demo-slots', 'electric-surfboard-guest-launch-map'].includes(article.slug) && <Link href="/products/x1-pro">View the X1 Pro electric surfboard</Link>}
           </section> : null}
           <section id="sources">
             <p className="section-kicker">Verification</p>
