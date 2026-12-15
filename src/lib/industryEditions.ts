@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-weather-credit",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "title": "When a weather hold cuts an electric surfboard ride short",
+    "excerpt": "A rental desk needs a rule for weather holds after check-in. Record time on the water, the board booked and what the guest can redeem on a return visit.",
+    "hero": "/editorial/electric-surfboard-weather-credit.webp",
+    "heroAlt": "Orange electric surfboard resting in a shaded resort hut overlooking a choppy sea",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-weather-credit.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-weather-credit.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-15"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Surfd",
+        "title": "This Week in Surfing: 13 December 2026",
+        "url": "https://surfd.com/culture/this-week-in-surfing-2026-12-13",
+        "publishedDate": "2026-12-13",
+        "accessedDate": "2026-12-15",
+        "note": "The competition window for the Pipeline finale."
+      }
+    ],
+    "keyTakeaways": [
+      "Confirm what happens if conditions change after check-in.",
+      "Record the remaining credit against a specific board type."
+    ],
+    "body": [
+      {
+        "heading": "The Pipeline event window",
+        "paragraphs": [
+          "Surfd’s 13 December roundup reports that the Championship Tour finale at Pipeline began on 9 December, with a competition window through 20 December. A surf contest can wait for conditions. A resort guest may have only one afternoon left."
+        ]
+      },
+      {
+        "heading": "What did the guest actually buy?",
+        "paragraphs": [
+          "Imagine a guest who paid for a briefing and 30 minutes on the water. The operator calls everyone back after 12 minutes. If the receipt says only “one experience”, the guest and the desk have little to work with when deciding what remains.",
+          "A resort could offer a credit for 18 minutes, a fresh session or a partial refund under its published terms. We favour stating the available choices on the booking confirmation. Show what happens if the guest checks out before the next opening."
+        ]
+      },
+      {
+        "heading": "Can the next shift honour the credit?",
+        "paragraphs": [
+          "A booking for the ZAIHAI X1 electric surfboard should retain its model reference when the desk moves it to a new day. Mark the credit as minutes or money and record whether another briefing is included. Make any change of equipment clear to the guest.",
+          "Before selling every slot tomorrow, look at outstanding credits by board type. A spare opening on a different activity will do little for a guest who wants to finish the original ride. The competition report is context for planning. It provides no guidance on where powered boards may operate."
+        ]
+      }
+    ],
+    "productFit": "For X1 fleet enquiries, include the number of boards reserved for rebookings.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "sup-or-electric-surfboard-rental-menu",
     "date": "2026-12-14",
     "updatedAt": "2026-12-14",
