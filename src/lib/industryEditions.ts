@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-deck-stance-photo",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "title": "Which foot goes forward on an electric surfboard?",
+    "excerpt": "For a rental order, a deck photo with the nose marked can clear up which foot goes forward and which fittings come with each electric surfboard.",
+    "hero": "/editorial/electric-surfboard-deck-stance-photo.webp",
+    "heroAlt": "Turquoise and white electric surfboard with two foot straps resting on a board rack",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-deck-stance-photo.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-deck-stance-photo.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-16"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "SurferToday",
+        "title": "Solly Surfboards makes a flippable asymmetrical bodyboard",
+        "url": "https://www.surfertoday.com/bodyboarding/flippable-asymmetrical-bodyboard",
+        "publishedDate": "2026-12-14",
+        "accessedDate": "2026-12-16",
+        "note": "A two-sided bodyboard design from Solly Surfboards."
+      }
+    ],
+    "keyTakeaways": [
+      "Ask for a straight overhead view of the deck.",
+      "Have the seller identify the stance shown on the order."
+    ],
+    "body": [
+      {
+        "heading": "An unusual bodyboard shape",
+        "paragraphs": [
+          "SurferToday featured a flippable asymmetrical bodyboard from Solly Surfboards. A rider can use either face depending on the wave. That unusual design raises a more everyday question for a shop ordering powered boards from photographs."
+        ]
+      },
+      {
+        "heading": "Which end is the nose?",
+        "paragraphs": [
+          "A close-up can show every stitch on a strap and still leave the rental desk guessing which end of the board it faces. A mirrored photo can even reverse the apparent stance.",
+          "Rental staff generally use regular for a left-foot-forward stance and goofy for a right-foot-forward stance. We would put the actual front foot on the order sheet as well, especially when the supplier and the rental desk work in different languages."
+        ]
+      },
+      {
+        "heading": "One photograph per configuration",
+        "paragraphs": [
+          "For an X1 Pro electric surfboard order, ask for a view from directly above showing the whole deck. Have the seller mark the nose and the intended front foot, and identify which fittings ship with that version.",
+          "If a shop wants to serve both stances, ask the seller to confirm the available configurations in writing. The two-sided bodyboard in the report gives no indication that a powered board can be flipped or that its fittings are interchangeable."
+        ]
+      }
+    ],
+    "productFit": "Ask for a deck photograph of the X1 Pro configuration offered for your order.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-weather-credit",
     "date": "2026-12-15",
     "updatedAt": "2026-12-15",
