@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "beach-patrol-dates-electric-surfboard-hire",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "Can you book an electric surfboard on a patrolled beach?",
+    "excerpt": "A beach can have daily patrols while an electric board hire session is unavailable. Check the exact beach, permitted activity and operator’s booking times.",
+    "hero": "/editorial/beach-patrol-dates-electric-surfboard-hire.webp",
+    "heroAlt": "Electric surfboard on a stand outside a beach hire kiosk with a dune path in the distance",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/beach-patrol-dates-electric-surfboard-hire.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/beach-patrol-dates-electric-surfboard-hire.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-17"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Shoalhaven City Council",
+        "title": "Lifeguards on duty begin from Friday 18 December",
+        "url": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Lifeguards-on-duty-begin-from-Friday-18-December",
+        "publishedDate": "2026-12-16",
+        "accessedDate": "2026-12-17",
+        "note": "Dates of scheduled beach patrols for the summer season."
+      }
+    ],
+    "keyTakeaways": [
+      "Confirm where powered boards are permitted.",
+      "List the hire desk and the riding area separately."
+    ],
+    "body": [
+      {
+        "heading": "When Shoalhaven patrols start",
+        "paragraphs": [
+          "Shoalhaven City Council announced on 16 December that patrols at seven beaches would start between 18 and 21 December. South Mollymook follows a different timetable. Daily patrols there began on 30 November and run until 28 February 2027."
+        ]
+      },
+      {
+        "heading": "A booking question with three different answers",
+        "paragraphs": [
+          "A visitor sees a patrolled beach on a council calendar and asks to collect an electric surfboard there on Friday. The calendar tells the visitor when lifeguards are scheduled. It says nothing about the Friday booking.",
+          "The local authority can explain where powered boards are permitted. The hire operator can confirm the meeting point and whether a board and instructor are available. Those answers may refer to different places, even within the same stretch of coast."
+        ]
+      },
+      {
+        "heading": "What belongs on the booking confirmation",
+        "paragraphs": [
+          "For an X1 electric surfboard booking, we would put the collection address and the agreed riding area on separate lines. A shop address beside the sand can easily be mistaken for the place where a session starts.",
+          "Ask the operator to identify the exact date, session time and location before you travel. The Shoalhaven announcement covers patrols only. It gives no indication that an electric board service operates at the beaches named."
+        ]
+      }
+    ],
+    "productFit": "Ask the operator to confirm which session, if any, offers the X1.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-deck-stance-photo",
     "date": "2026-12-16",
     "updatedAt": "2026-12-16",
