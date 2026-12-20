@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-surf-experience-demo",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "title": "Does surfing experience carry over to an electric board demo?",
+    "excerpt": "A guest who surfs every weekend may never have used a powered board. A booking form should give them room to describe both kinds of experience.",
+    "hero": "/editorial/electric-surfboard-surf-experience-demo.webp",
+    "heroAlt": "An electric board with foot straps on a stand near a conventional surfboard at a beach hut",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-surf-experience-demo.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-surf-experience-demo.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-20"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "DUKE",
+        "title": "Medina, four-time champion",
+        "url": "https://dukesurf.com/en/Medina-four-time-champion/",
+        "publishedDate": "2026-12-19",
+        "accessedDate": "2026-12-20",
+        "note": "Result of the Pipeline quarter-final and the world title."
+      }
+    ],
+    "keyTakeaways": [
+      "Ask separately about wave riding and powered boards.",
+      "Record which electric board the guest has ridden."
+    ],
+    "body": [
+      {
+        "heading": "A fourth title at Pipeline",
+        "paragraphs": [
+          "DUKE reported on 19 December that Gabriel Medina secured his fourth world title in the quarter-finals at Pipeline, where he beat Ethan Ewing. His result tells us about competitive surfing. A beach operator has a different decision to make when a guest asks to try an electric board."
+        ]
+      },
+      {
+        "heading": "What does “experienced” mean at a hire desk?",
+        "paragraphs": [
+          "A guest booking a holiday session might tick the most advanced box on a form because they have surfed for years. The operator could read the same answer as previous experience using a motor and a hand controller.",
+          "We would replace the single question with two. Which boards have you used on waves? Have you ridden an electric board before, and if so, which one? A guest can now describe years of surfing and a first attempt at powered riding without contradicting themselves."
+        ]
+      },
+      {
+        "heading": "How the answer changes an enquiry",
+        "paragraphs": [
+          "We list the X1 Pro electric surfboard for experienced riders and premium demonstrations. A resort considering this model can ask the operator to distinguish first-time electric bookings from returning riders in its enquiry records.",
+          "That split tells the resort more about demand for a particular demonstration than a count of guests who call themselves surfers. The operator still needs to assess each rider and the conditions at the venue."
+        ]
+      }
+    ],
+    "productFit": "Ask the venue about experience requirements for an X1 Pro demo.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "beach-patrol-dates-electric-surfboard-hire",
     "date": "2026-12-17",
     "updatedAt": "2026-12-17",
