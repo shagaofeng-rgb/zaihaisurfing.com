@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-booking-shore-exposure",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "title": "An electric surfboard booking needs a launch beach",
+    "excerpt": "Give the launch beach and local date on the booking. A guest reading an island forecast from home may have the wrong day or coastline in mind.",
+    "hero": "/editorial/electric-surfboard-booking-shore-exposure.webp",
+    "heroAlt": "Two electric boards on a wooden rack beside a sheltered bay and an exposed headland",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-booking-shore-exposure.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-booking-shore-exposure.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-21"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Big Island Now",
+        "title": "Hawaii County Surf Forecast for December 20, 2026",
+        "url": "https://bigislandnow.com/2026/12/19/hawaii-county-surf-forecast-for-december-20-2026/",
+        "publishedDate": "2026-12-19",
+        "accessedDate": "2026-12-21",
+        "note": "Hawaii County surf forecasts by coast."
+      }
+    ],
+    "keyTakeaways": [
+      "Record the local date and the named beach.",
+      "Check which shore the forecast covers."
+    ],
+    "body": [
+      {
+        "heading": "One forecast, several shorelines",
+        "paragraphs": [
+          "Big Island Now published its Hawaii County surf forecast for December 20 at 8 p.m. local time on December 19. The forecast listed different surf heights for north-, east- and south-facing shores in the windward and southeast area."
+        ]
+      },
+      {
+        "heading": "Which morning did the guest book?",
+        "paragraphs": [
+          "A guest in Tokyo opens the bulletin as soon as it appears. It is already the afternoon of December 20 in Japan. In Hawaii the forecast covers the following morning.",
+          "A confirmation that says “tomorrow at nine” leaves room for a costly mistake. Write the calendar date and local time beside the launch beach, then point the guest to the part of the forecast that covers that shore."
+        ]
+      },
+      {
+        "heading": "What belongs in the fleet calendar",
+        "paragraphs": [
+          "We list the ZAIHAI X1 electric surfboard for rentals and resort demonstrations. Alongside the board allocation, record the named site and the person who will confirm the session locally.",
+          "A surf forecast describes expected conditions. Local rules for powered boards and the site assessment still need checking. The forecast makes no recommendation about using the X1."
+        ]
+      }
+    ],
+    "productFit": "Check the launch location before reserving an X1.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-surf-experience-demo",
     "date": "2026-12-20",
     "updatedAt": "2026-12-20",
