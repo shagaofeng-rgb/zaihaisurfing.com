@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-hotel-enquiry-count",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "How many hotel surf enquiries are for an electric board?",
+    "excerpt": "Ask what the visitor wants to do before counting a request as a potential electric surfboard booking.",
+    "hero": "/editorial/electric-surfboard-hotel-enquiry-count.webp",
+    "heroAlt": "A longboard, a shortboard and a powered board on separate stands overlooking a bay",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-hotel-enquiry-count.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-hotel-enquiry-count.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-22"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "FWNBC Financial Calls",
+        "title": "2026 Hainan Free Trade Port World Surfing Qualifying Series (WSL QS 6000) Concludes at Riyue Bay, Wanning",
+        "url": "https://fwnbc.financialcalls.com/2026-hainan-free-trade-port-world-surfing-qualifying-series-wsl-qs-6000-concludes-at-riyue-bay-wanning/",
+        "publishedDate": "2026-12-21",
+        "accessedDate": "2026-12-22",
+        "note": "Wanning event dates and shortboard results."
+      }
+    ],
+    "keyTakeaways": [
+      "Separate spectator questions from requests to ride.",
+      "Count guests who could not get a suitable slot."
+    ],
+    "body": [
+      {
+        "heading": "Shortboard and longboard results at Riyue Bay",
+        "paragraphs": [
+          "A December 21 report on the Wanning competition at Riyue Bay said the event ended on December 19. Yang Siqi finished second in the women’s shortboard competition. The report also covered longboard results."
+        ]
+      },
+      {
+        "heading": "A spectator asks about surfing",
+        "paragraphs": [
+          "Consider a hotel desk that receives 30 messages about surfing. Twelve guests want directions to a spectator area, ten want a conventional lesson and eight ask about a powered board.",
+          "The hotel can help all 30. Only eight messages belong in the initial estimate of interest in a powered demonstration. The number of people who confirm a time may be smaller again."
+        ]
+      },
+      {
+        "heading": "Before adding a board to the resort fleet",
+        "paragraphs": [
+          "We list the ZAIHAI X1 Pro electric surfboard for resort demonstrations and experienced riders. Ask which visitors want that kind of session and which simply want to see how the board works from shore.",
+          "Keep separate counts for enquiries, confirmed sessions and guests who could not get a suitable slot. If several guests ask for the same sold-out slot, the desk has a reason to review the timetable before ordering another board."
+        ]
+      }
+    ],
+    "productFit": "Check the number of requests for an X1 Pro demonstration.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-booking-shore-exposure",
     "date": "2026-12-21",
     "updatedAt": "2026-12-21",
