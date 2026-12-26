@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-storage-rack-board-bag",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "Will an electric surfboard fit a longboard rack?",
+    "excerpt": "Measure the gap between the rack arms and the turn through the door with the board in its bag. Length alone can be misleading.",
+    "hero": "/editorial/electric-surfboard-storage-rack-board-bag.webp",
+    "heroAlt": "A powered board on a trolley beside a travel bag and conventional longboards",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-storage-rack-board-bag.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-storage-rack-board-bag.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-26"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Associated Press via NBC 5 Dallas-Fort Worth",
+        "title": "‘Surfing Santa’ catches waves in Southern California – NBC 5 Dallas-Fort Worth",
+        "url": "https://www.nbcdfw.com/news/national-international/surfing-santa-southern-california/4121519/",
+        "publishedDate": "2026-12-23",
+        "accessedDate": "2026-12-26",
+        "note": "A longboard outing in Seal Beach, California."
+      }
+    ],
+    "keyTakeaways": [
+      "Measure the opening with neighbouring boards in place.",
+      "Get the dimensions of the board in its bag."
+    ],
+    "body": [
+      {
+        "heading": "A family longboard tradition in Seal Beach",
+        "paragraphs": [
+          "In a 23 December Associated Press report from Seal Beach, California, Michael Pless Jr. carried on a family holiday tradition by riding a longboard in a Santa suit. He and his father run a local surf school."
+        ]
+      },
+      {
+        "heading": "The turn into the storage room",
+        "paragraphs": [
+          "For a school considering a separate powered-board demonstration, we would check storage before ordering a rack extension. The usual longboards may slide into their slots from one end. A trolley arriving through a side door needs room to turn.",
+          "Ask the team to measure the narrowest opening along that route with the neighbouring slots occupied. A board that fits an empty rack can still catch the next bag on the way out."
+        ]
+      },
+      {
+        "heading": "Which dimensions go to the rack supplier?",
+        "paragraphs": [
+          "Our X1 Pro electric surfboard page lists the board at 1,720 × 840 × 520 mm. Ask for the packed dimensions and the support requirements for the chosen configuration before specifying the rack.",
+          "A full-size outline of the packed board helps the operator check the turn from the doorway. Have the rack supplier confirm the support points and load rating separately."
+        ]
+      }
+    ],
+    "productFit": "Confirm X1 Pro packing dimensions with the supplier.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. Confirm permitted activities with the relevant local authority."
+  },
+  {
     "slug": "electric-surfboard-hotel-enquiry-count",
     "date": "2026-12-22",
     "updatedAt": "2026-12-22",
