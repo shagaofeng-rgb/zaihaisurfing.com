@@ -127,6 +127,7 @@ export default async function NewsArticlePage(props: NewsArticlePageProps) {
             <ul>{article.keyTakeaways.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <EditorialContent sections={article.body} />
+          {article.slug === "electric-surfboard-demo-wetsuit-size-mix" && <div><p><Link href="/products/x1">See the X1 rental option</Link></p><a style={{display:"inline-flex",alignItems:"center",justifyContent:"center",maxWidth:"100%",minHeight:44,margin:"14px 0",padding:"10px 16px",borderRadius:6,background:"#104866",color:"#fff",fontWeight:600,lineHeight:1.45,textAlign:"center",whiteSpace:"normal",textDecoration:"none"}} href={"/en/contact#inquiry-form"}>{"Discuss a dealer order"}</a></div>}
           {article.productFit ? <section className="product-fit-box">
             <p className="section-kicker">Editorial context</p>
             <h2>Industry relevance</h2>

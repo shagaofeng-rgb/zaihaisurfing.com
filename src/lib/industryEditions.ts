@@ -4,8 +4,8 @@ export const industryEditions: NewsArticle[] = [
     "slug": "electric-surfboard-demo-wetsuit-size-mix",
     "date": "2026-12-27",
     "updatedAt": "2026-12-27",
-    "title": "Four boards are ready. Does the next group have wetsuits?",
-    "excerpt": "When a resort orders demo boards, the wetsuit sizes that guests ask for twice in a row can decide how many bookings it can take.",
+    "title": "X1 or X1 Pro for a resort’s first electric surfboard order?",
+    "excerpt": "A resort wants a price for four boards and enough wetsuits for two groups. Before quoting four identical boards, ask who’s booked for the second session.",
     "hero": "/editorial/electric-surfboard-demo-wetsuit-size-mix.webp",
     "heroAlt": "Electric surfboard on a padded rack near wetsuits in different sizes",
     "imageCredit": {
@@ -32,32 +32,32 @@ export const industryEditions: NewsArticle[] = [
       }
     ],
     "keyTakeaways": [
-      "Count requests by suit size across back-to-back sessions.",
-      "Allow for the time each suit spends off the rack."
+      "Compare the hire timetable with the listed ride time.",
+      "Price spare batteries and chargers against actual turnaround needs."
     ],
     "body": [
       {
-        "heading": "A wetsuit order in Henan",
+        "heading": "A resort order starts with the guest list",
         "paragraphs": [
-          "A December 25 report from Workers’ Daily, carried by Yunnan.com, showed a workshop in Renhou village, Henan, filling an order for diving gear on December 21. Its wetsuits and surf apparel reach more than 20 countries and regions, including Australia."
+          "On December 25, Workers’ Daily reported via Yunnan.com on a workshop in Henan filling an order for diving equipment. It supplies wetsuits and surf clothing to more than 20 countries and regions. A dealer putting together a resort package needs two different buying lists."
         ]
       },
       {
-        "heading": "A size missing from the rail",
+        "heading": "Which board earns its place on the rack?",
         "paragraphs": [
-          "Picture two groups booked for consecutive sessions. The first four guests take two medium suits and two large ones. Three guests in the next group request medium. The first group’s suits are still being cleaned.",
-          "A spare set with one suit in each of four sizes leaves two of those guests waiting. A buyer looking only at the total sees eight suits for four boards and assumes the second session is covered."
+          "For repeat rentals, start with the ZAIHAI X1. Its 10 kW motor and listed ride time of 60–80 minutes make it the first model we’d compare against the resort’s booking sheet. For a yacht club running performance demos for experienced riders, we’d show the X1 Pro electric surfboard. It has a 12 kW motor and a listed ride time of 45 minutes.",
+          "Those are catalogue figures. Conditions and riding style affect time on the water. Both boards have quick-release batteries, so ask what a spare battery and charger would cost before you promise back-to-back sessions."
         ]
       },
       {
-        "heading": "Read the booking sheet by size",
+        "heading": "Four boards won’t tell you how many medium suits to buy",
         "paragraphs": [
-          "Our X1 Pro electric surfboard is for experienced riders. A resort planning demos for these guests can start by counting requests by size across consecutive bookings, including requests it had to turn down.",
-          "Check how long each suit stays off the rail after a return. That interval tells the buyer which bookings overlap and where a few extra suits would let the desk release another slot."
+          "If two medium suits are still being cleaned when three more guests ask for that size, the second group is short of suits even if the rail looks full. Count suit sizes across overlapping bookings. Count boards by the sessions and riders they’ll serve.",
+          "For a dealer quote, select Distributor and Multiple Products. Tell us where you sell, how many boards you’re considering and how the resort splits hire sessions and experienced-rider demos. We can discuss a mix of X1 and X1 Pro boards and list the battery options separately."
         ]
       }
     ],
-    "productFit": "Match the X1 Pro demo schedule for experienced riders to available wetsuit sizes.",
+    "productFit": "X1 for rental fleet enquiries. X1 Pro for performance demos with experienced riders.",
     "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The booking example is hypothetical."
   },
   {
