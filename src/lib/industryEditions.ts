@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-demo-wetsuit-size-mix",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "Four boards are ready. Does the next group have wetsuits?",
+    "excerpt": "When a resort orders demo boards, the wetsuit sizes that guests ask for twice in a row can decide how many bookings it can take.",
+    "hero": "/editorial/electric-surfboard-demo-wetsuit-size-mix.webp",
+    "heroAlt": "Electric surfboard on a padded rack near wetsuits in different sizes",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-demo-wetsuit-size-mix.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-demo-wetsuit-size-mix.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-27"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Workers’ Daily via Yunnan.com",
+        "title": "帮扶车间产销旺_国内_新闻频道_云南网",
+        "url": "https://news.yunnan.cn/system/2026/12/25/034232871.shtml",
+        "publishedDate": "2026-12-25",
+        "accessedDate": "2026-12-27",
+        "note": "Production and exports of diving and surf apparel from Henan."
+      }
+    ],
+    "keyTakeaways": [
+      "Count requests by suit size across back-to-back sessions.",
+      "Allow for the time each suit spends off the rack."
+    ],
+    "body": [
+      {
+        "heading": "A wetsuit order in Henan",
+        "paragraphs": [
+          "A December 25 report from Workers’ Daily, carried by Yunnan.com, showed a workshop in Renhou village, Henan, filling an order for diving gear on December 21. Its wetsuits and surf apparel reach more than 20 countries and regions, including Australia."
+        ]
+      },
+      {
+        "heading": "A size missing from the rail",
+        "paragraphs": [
+          "Picture two groups booked for consecutive sessions. The first four guests take two medium suits and two large ones. Three guests in the next group request medium. The first group’s suits are still being cleaned.",
+          "A spare set with one suit in each of four sizes leaves two of those guests waiting. A buyer looking only at the total sees eight suits for four boards and assumes the second session is covered."
+        ]
+      },
+      {
+        "heading": "Read the booking sheet by size",
+        "paragraphs": [
+          "Our X1 Pro electric surfboard is for experienced riders. A resort planning demos for these guests can start by counting requests by size across consecutive bookings, including requests it had to turn down.",
+          "Check how long each suit stays off the rail after a return. That interval tells the buyer which bookings overlap and where a few extra suits would let the desk release another slot."
+        ]
+      }
+    ],
+    "productFit": "Match the X1 Pro demo schedule for experienced riders to available wetsuit sizes.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The booking example is hypothetical."
+  },
+  {
     "slug": "electric-surfboard-storage-rack-board-bag",
     "date": "2026-12-26",
     "updatedAt": "2026-12-26",
