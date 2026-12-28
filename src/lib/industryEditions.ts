@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "wave-pool-electric-surfboard-demo-area",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "Does a wave pool need electric surfboards?",
+    "excerpt": "A resort drawing shows a wave pool, a hotel and a board store. Before putting electric boards in the opening order, ask the operator to point out where guests would ride them.",
+    "hero": "/editorial/wave-pool-electric-surfboard-demo-area.webp",
+    "heroAlt": "An electric board on padded stands inside a rental shed overlooking a sheltered bay",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/wave-pool-electric-surfboard-demo-area.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/wave-pool-electric-surfboard-demo-area.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-28"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "China News Service",
+        "title": "潮玩体育补链广州文旅 湾区都市冲浪综合体动工-中新网",
+        "url": "https://www.chinanews.com/sh/2026/12-26/10755352.shtml",
+        "publishedDate": "2026-12-26",
+        "accessedDate": "2026-12-28",
+        "note": "Planned facilities in Guangzhou."
+      }
+    ],
+    "keyTakeaways": [
+      "Confirm where powered riding is allowed.",
+      "Choose the demo package for the planned session length."
+    ],
+    "body": [
+      {
+        "heading": "A proposed wave pool in Guangzhou",
+        "paragraphs": [
+          "China News Service reported on December 26 that construction had begun on a surf and sports park in Huadu, Guangzhou. Plans include an artificial wave pool of about 20,000 square metres. The announcement describes a wave attraction and makes no mention of powered board sessions."
+        ]
+      },
+      {
+        "heading": "Where the board gets its drive",
+        "paragraphs": [
+          "The pool supplies the wave for a conventional surf lesson. Our X1 electric surfboard carries its own 10 kW drive. A lesson plan built around catching a wave gives a dealer little reason to include a powered board in that package.",
+          "We’d consider an X1 demonstration for an operator with a separate area where powered riding is permitted. The quick-release battery is worth showing the staff who turn the equipment around between sessions."
+        ]
+      },
+      {
+        "heading": "One question for the resort operator",
+        "paragraphs": [
+          "Ask for the name of the activity on the booking screen. If the only answer is a wave lesson, leave electric boards off the initial order. A separately managed powered session gives the dealer something concrete to price.",
+          "For a demo enquiry, select Distributor and X1 Electric Surfboard. Include the venue, planned session length and number of boards you want on the water at once. Ask for the board and spare battery options separately."
+        ]
+      }
+    ],
+    "productFit": "Consider an X1 demo only in a separate area approved for powered boards.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The demo scenario is hypothetical."
+  },
+  {
     "slug": "electric-surfboard-demo-wetsuit-size-mix",
     "date": "2026-12-27",
     "updatedAt": "2026-12-27",
