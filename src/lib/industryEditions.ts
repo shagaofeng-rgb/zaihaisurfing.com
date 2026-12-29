@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-club-turning-demo",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "title": "An electric surfboard demo that includes the turns",
+    "excerpt": "A fast pass across the lake makes a good video. A club instructor watching the same board turn around a buoy gets a better look at how the rider sets up for the next leg.",
+    "hero": "/editorial/electric-surfboard-club-turning-demo.webp",
+    "heroAlt": "Electric jet surfboard on a low stand beside a buoyed course on calm water",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-club-turning-demo.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-club-turning-demo.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-29"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "最美凤凰传媒网",
+        "title": "2026年柳州市中小学生（青少年）动力冲浪板锦标赛成功举办",
+        "url": "https://zmzgmtbd.com/?a=show&c=index&catid=109&id=11402&m=content",
+        "publishedDate": "2026-12-14",
+        "accessedDate": "2026-12-29",
+        "note": "Circuit and straight-line classes at Liuzhou."
+      }
+    ],
+    "keyTakeaways": [
+      "Compare straight running and turns.",
+      "Choose a board for the experience level of your group."
+    ],
+    "body": [
+      {
+        "heading": "Two kinds of race in Liuzhou",
+        "paragraphs": [
+          "A December 14 report on the Liuzhou power surfboard championships, held December 12–13, listed electric-board circuit and straight-line events. The distinction is useful for a separate buying decision at a club that runs demonstrations for experienced adults."
+        ]
+      },
+      {
+        "heading": "What the second run adds",
+        "paragraphs": [
+          "For a club with an approved powered riding area and an experienced adult test team, we’d put the X1 Pro electric surfboard on the demo list. Its 12 kW motor and listed top speed of 61 km/h tell the buyer about the power package. Neither figure describes how a rider will feel coming out of a turn.",
+          "Have the club’s instructor compare rider feedback on a straight section and on the club’s usual marked course. Ask which part of the session felt predictable and where the rider wanted a different response."
+        ]
+      },
+      {
+        "heading": "Decide who gets the demonstration",
+        "paragraphs": [
+          "We’d keep the X1 Pro for the experienced group. The school event in the report gives no basis for selecting it for children or for a first lesson.",
+          "For a club enquiry, select X1 Pro and describe the approved riding area, rider experience and planned sessions per day. Ask ZAIHAI about a demonstration unit before pricing a fleet."
+        ]
+      }
+    ],
+    "productFit": "The X1 Pro is a candidate for an experienced adult demo group.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The demo scenario is hypothetical."
+  },
+  {
     "slug": "wave-pool-electric-surfboard-demo-area",
     "date": "2026-12-28",
     "updatedAt": "2026-12-28",
