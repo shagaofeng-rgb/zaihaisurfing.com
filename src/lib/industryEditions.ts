@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-surfboard-x1-return-lessons",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "title": "How many X1 electric surfboards does a lesson programme need?",
+    "excerpt": "Suppose a visitor books a short ride, then comes back for a longer lesson the following week. When both sessions fall on a busy Saturday, which one has to wait?",
+    "hero": "/editorial/electric-surfboard-x1-return-lessons.webp",
+    "heroAlt": "An electric jet board, helmet and buoyancy vest laid out for a lakeside lesson",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-x1-return-lessons.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/electric-surfboard-x1-return-lessons.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-30"
+    },
+    "tags": [
+      "Board rentals",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Xinhua Daily / Jiao Hui Dian via China Jiangsu Net",
+        "title": "一块动力冲浪板，开启更多人水上运动之旅",
+        "url": "https://jsnews.jschina.com.cn/jsyw/202612/t20261229_s6b337919e4b0a767a7f58bc6.shtml",
+        "publishedDate": "2026-12-29",
+        "accessedDate": "2026-12-30",
+        "note": "A rider’s progression at a Changzhou club."
+      }
+    ],
+    "keyTakeaways": [
+      "Time the gap between sessions.",
+      "Check instructor availability before adding a board."
+    ],
+    "body": [
+      {
+        "heading": "From a taster to regular lessons",
+        "paragraphs": [
+          "On 29 December, China Jiangsu Net carried a Xinhua Daily account of a rider in Changzhou who went from a brief introduction to coached lessons and regular group practice. It’s a useful example of how one club’s equipment needs can change over time."
+        ]
+      },
+      {
+        "heading": "A booking can outlast the ride",
+        "paragraphs": [
+          "For a dealer supplying a club that runs adult sessions, we’d start with one ZAIHAI X1 electric surfboard for a trial. The rental model lists a 50 Ah battery and 60–80 minutes of ride time. Those figures can’t tell a club how many lessons it can sell.",
+          "Take a hypothetical hour with two 15-minute tasters and a 30-minute return lesson. That uses every minute before handovers. Even with plenty of charge left, one board cannot cover all three bookings in that hour if it needs time ashore between riders."
+        ]
+      },
+      {
+        "heading": "When a second board helps",
+        "paragraphs": [
+          "Record the time each board comes ashore and when the instructor clears it for the next session. If riders wait for a board while an instructor is free, try a second board. If two riders need the same instructor, change the timetable first.",
+          "Tell us where powered boards are permitted, how you split taster sessions and lessons, and how many instructors cover the busiest hour. Ask for an X1 trial quote on that basis."
+        ]
+      }
+    ],
+    "productFit": "Time a trial with an X1 before sizing a fleet.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The lesson timetable is hypothetical."
+  },
+  {
     "slug": "electric-surfboard-club-turning-demo",
     "date": "2026-12-29",
     "updatedAt": "2026-12-29",
