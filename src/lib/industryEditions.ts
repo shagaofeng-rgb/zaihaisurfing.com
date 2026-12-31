@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "rage-shark-x-lakeside-rental-route",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "title": "When a lake rental needs a seat instead of a surfboard",
+    "excerpt": "After picking berries, a guest wants a short ride around the lake. What can the rental desk offer someone who wants to stay seated?",
+    "hero": "/editorial/rage-shark-x-lakeside-rental-route.webp",
+    "heroAlt": "Seated electric go-kart boat with a steering wheel beside a sheltered lakeside dock",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/rage-shark-x-lakeside-rental-route.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/rage-shark-x-lakeside-rental-route.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-31"
+    },
+    "tags": [
+      "Lake rentals",
+      "Electric go-kart boats"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "Yuxi Net",
+        "title": "五个“互嵌”绘就和美新画卷——玉溪市江川区搭建各民族交往交流交融平台观察-玉溪网",
+        "url": "https://www.yuxinet.cn/content/202612/17/c2147583.html",
+        "publishedDate": "2026-12-17",
+        "accessedDate": "2026-12-31",
+        "note": "A Yunnan attraction pairs a seated boat with berry picking."
+      }
+    ],
+    "keyTakeaways": [
+      "Check whether guests want a seated ride.",
+      "Evaluate the return to the berth."
+    ],
+    "body": [
+      {
+        "heading": "A lakeside stop in Jiangchuan",
+        "paragraphs": [
+          "On 17 December 2026, Yuxi Net described a lakeside project in Jiangchuan, Yunnan, pairing blueberry picking on shore with an electric go-kart boat attraction on the water. For a dealer, that’s a reason to ask what the guests came to do on shore."
+        ]
+      },
+      {
+        "heading": "What to show the operator",
+        "paragraphs": [
+          "We’d start with one Rage Shark X electric go-kart boat. With a seat and steering wheel, a guest can try the route without first learning to balance on a board. A surf school selling instruction has a good reason to stick with boards.",
+          "At a scenic lake the return to the dock deserves as much attention as the outbound run. Ask the operator to assess the turn back towards the berth and the view from the supervision point on the proposed route."
+        ]
+      },
+      {
+        "heading": "One boat before a fleet",
+        "paragraphs": [
+          "The catalogue lists a 15 kW motor and a 76 Ah battery. Neither figure tells the rental desk how many guests it can book. Time a complete supervised session, including boarding and the handover at the berth, under the site’s approved operating conditions.",
+          "For a demo enquiry, describe the permitted water area, dock access and charging arrangements. Include the destination and ask for a price on one boat before discussing a fleet."
+        ]
+      }
+    ],
+    "productFit": "Evaluate the Rage Shark X on the proposed route.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The setting illustrates a proposed rental trial."
+  },
+  {
     "slug": "electric-surfboard-x1-return-lessons",
     "date": "2026-12-30",
     "updatedAt": "2026-12-30",
