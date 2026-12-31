@@ -1,9 +1,10 @@
-import {cronAuthorized} from '@/lib/cronAuth';
-
-export const runtime = 'nodejs';
-export const dynamic = 'force-dynamic';
-
-export async function GET(request: Request) {
-  if (!cronAuthorized(request)) return Response.json({success: false, error: 'Unauthorized'}, {status: 401});
-  return Response.json({success: false, error: 'Retired endpoint. Use /api/cron/news-ingest or /api/cron/news-publish.'}, {status: 410});
+// Built-in news jobs are retired. Editor and external publishing routes are separate.
+function retired() {
+  return Response.json(
+    { success: false, error: "news_automation_disabled" },
+    { status: 410, headers: { "Cache-Control": "no-store" } },
+  );
 }
+
+export const GET = retired;
+export const POST = retired;
