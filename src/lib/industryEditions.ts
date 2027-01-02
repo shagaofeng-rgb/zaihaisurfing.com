@@ -1,6 +1,66 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "x1-pro-electric-surfboard-battery-change-dock",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "Can your dock handle an X1 Pro battery change?",
+    "excerpt": "The X1 Pro has a quick-release battery that weighs 25 kg. A club planning back-to-back sessions should check the route from the board stand to the service area.",
+    "hero": "/editorial/x1-pro-electric-surfboard-battery-change-dock.webp",
+    "heroAlt": "Electric surfboard on a padded stand beside a battery trolley and lake buoys",
+    "imageCredit": {
+      "publisher": "ZAIHAI SURFING",
+      "sourceUrl": "https://www.zaihaisurfing.com/editorial/x1-pro-electric-surfboard-battery-change-dock.webp",
+      "imageUrl": "https://www.zaihaisurfing.com/editorial/x1-pro-electric-surfboard-battery-change-dock.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2027-01-02"
+    },
+    "tags": [
+      "Club operations",
+      "Electric surfboards"
+    ],
+    "category": "Water Sports Destinations",
+    "readTime": "2 min read",
+    "sources": [
+      {
+        "name": "China Sports Daily via New Sports",
+        "title": "全国电动冲浪板锦标赛闭幕 - 新体育网",
+        "url": "https://www.new-sports.cn/jingti/202612/t20261207_277845.html",
+        "publishedDate": "2026-12-07",
+        "accessedDate": "2027-01-02",
+        "note": "Results cover circuit and slalom events."
+      }
+    ],
+    "keyTakeaways": [
+      "Check the path for a trolley carrying the battery.",
+      "Measure water time and turnaround separately."
+    ],
+    "body": [
+      {
+        "heading": "Two disciplines at West Taihu Lake",
+        "paragraphs": [
+          "China Sports Daily reported on 7 December 2026 that the national electric surfboard championships had closed at West Taihu Lake in Changzhou the day before. The results covered circuit racing and slalom. A club offering both types of practice has a practical decision to make between sessions."
+        ]
+      },
+      {
+        "heading": "Where does the pack go?",
+        "paragraphs": [
+          "The ZAIHAI X1 Pro pairs a 12 kW drive with a 72 V, 50 Ah battery. Quick release describes the fitting. It doesn’t tell the club how to move a 25 kg pack past a narrow gate or down a flight of steps.",
+          "We’d take a trolley round the proposed route with the board still on its stand. If the wheels catch at the gangway or the service area is a long walk away, settle the handling plan with the operator before adding another pack to the order."
+        ]
+      },
+      {
+        "heading": "Time the whole changeover",
+        "paragraphs": [
+          "The listed 45 minutes of riding depends on conditions. A group practising repeated starts may get different results from riders doing steady laps. Record each group’s water time and the time until the board is ready again.",
+          "Ask about a club demo with the dock layout, session timetable and destination. Request a separate price and compatibility check for a spare battery."
+        ]
+      }
+    ],
+    "productFit": "Check the X1 Pro battery handling route.",
+    "editorialDisclaimer": "Independent commentary from ZAIHAI SURFING. The setting illustrates a club practice setting."
+  },
+  {
     "slug": "rage-shark-x-lakeside-rental-route",
     "date": "2026-12-31",
     "updatedAt": "2026-12-31",
